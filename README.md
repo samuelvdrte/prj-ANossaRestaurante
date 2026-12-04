@@ -1,5 +1,3 @@
-# prj-ANossaRestaurante
-
 # A Nossa Restaurante
 
 Aplicação web full stack de delivery e gestão de cardápio com frontend em **React (Vite)** e backend em **Python (Flask)** com banco de dados relacional **SQLite**. O frontend é compilado para ficheiros estáticos (`frontend/dist`) e servido pelo próprio Flask, permitindo publicar toda a aplicação num único serviço (como no Render) sob o mesmo domínio[cite: 3].
